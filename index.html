@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Budget Calculator</title>
+    <!-- We connect our Paint & Polish step (CSS) here -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Connecting to a high-quality font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- This is our Main 'Desk' where everything sits -->
+    <main class="app-container">
+        
+        <header class="app-header">
+            <h1>Travel Budget</h1>
+            <p>Define your bucket, pour into envelopes.</p>
+        </header>
+
+        <!-- Our Main Box: The Total Budget we are starting with -->
+        <section class="budget-section box-panel">
+            <div class="input-group main-budget">
+                <label for="total-budget">Total Available Budget ($)</label>
+                <input type="number" id="total-budget" placeholder="e.g. 5000" min="0" step="any">
+            </div>
+        </section>
+
+        <!-- The Display Screen: Shows us exactly how much water is left in our main box -->
+        <section class="summary-section">
+            <div class="summary-card box-panel">
+                <h3>Total Spent</h3>
+                <div class="amount expense-amount" id="display-expenses">$0.00</div>
+            </div>
+            <div class="summary-card box-panel highlight">
+                <h3>Money Left</h3>
+                <div class="amount remaining-amount" id="display-remaining">$0.00</div>
+            </div>
+        </section>
+
+        <!-- The Envelopes: Where we pour our money out -->
+        <section class="expenses-section box-panel">
+            <h2>Your Envelopes (Expenses)</h2>
+            <div class="expenses-grid">
+                
+                <div class="input-group">
+                    <label for="exp-flights">✈️ Flights</label>
+                    <input type="number" id="exp-flights" class="expense-input" placeholder="0" min="0" step="any">
+                </div>
+
+                <div class="input-group">
+                    <label for="exp-lodging">🏨 Lodging</label>
+                    <input type="number" id="exp-lodging" class="expense-input" placeholder="0" min="0" step="any">
+                </div>
+
+                <div class="input-group">
+                    <label for="exp-food">🍔 Food</label>
+                    <input type="number" id="exp-food" class="expense-input" placeholder="0" min="0" step="any">
+                </div>
+
+                <div class="input-group">
+                    <label for="exp-activities">🎟️ Activities</label>
+                    <input type="number" id="exp-activities" class="expense-input" placeholder="0" min="0" step="any">
+                </div>
+
+                <div class="input-group">
+                    <label for="exp-transport">🚕 Transport</label>
+                    <input type="number" id="exp-transport" class="expense-input" placeholder="0" min="0" step="any">
+                </div>
+
+                <div class="input-group">
+                    <label for="exp-misc">🛍️ Misc</label>
+                    <input type="number" id="exp-misc" class="expense-input" placeholder="0" min="0" step="any">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- We connect the Brain (JS) here -->
+    <script src="app.js"></script>
+</body>
+</html>
